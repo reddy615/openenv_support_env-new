@@ -114,15 +114,9 @@ support-ticket-triage-env/
 │   └── tasks.py
 └── server/
     └── app.py
-```
-
-## Local setup
-
-```bash
-python -m venv .venv
-source .venv/bin/activate   # Windows: .venv\Scripts\activate
-pip install -r requirements.txt
-pip install -e .
+title: OpenEnv Support Env
+sdk: docker
+app_port: 7860
 uvicorn server.app:app --reload --host 0.0.0.0 --port 8000
 ```
 
