@@ -1,0 +1,14 @@
+name: support-ticket-triage-env
+version: 1.0.0
+description: Real-world customer support ticket triage environment for agent training.
+entrypoint: server.app:app
+package: support-ticket-triage-env
+transport: http
+endpoints:
+  reset: /reset
+  step: /step
+  state: /state
+  health: /health
+artifacts:
+  baseline: inference.py
+  dockerfile: Dockerfile
