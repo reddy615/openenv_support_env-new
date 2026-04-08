@@ -15,6 +15,11 @@ class ResetRequest(BaseModel):
     seed: int | None = None
 
 
+@app.get("/")
+def home() -> dict:
+    return {"message": "OpenEnv running"}
+
+
 @app.get("/health")
 def health() -> dict:
     return {"status": "healthy"}
